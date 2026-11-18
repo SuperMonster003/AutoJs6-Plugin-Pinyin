@@ -167,6 +167,37 @@
   "text_link_pinyin4j_plugin": "Sibling plugin Pinyin4j",
   "text_link_hotoo_pinyin": "pinyin library (API design reference)",
   "text_link_jieba_analysis": "jieba-analysis project",
-  "p_instruction_options": "Supported options include `style` (Pinyin style), `mode` (normal/surname/place-name), `segment` (word segmentation), `heteronym` (all candidate readings), `group` (merge by words) and per-call `customDictionary` reading overrides.",
-  "p_instruction_docs": "For more usage and option details, refer to the [AutoJs6 Pinyin documentation]({{ docs_pinyin_url }}) and the [project homepage]({{ repo_url }})."
+  "instruction_p_what": "The Pinyin plugin gives AutoJs6 scripts offline Chinese-to-Pinyin conversion. Through the global module `pinyin`, scripts convert Chinese text into Pinyin with tone marks, tone numbers, initial letters and other styles, with support for heteronyms, word segmentation and surname and place-name modes. It is useful for sorting, searching and initial-letter indexing.",
+  "instruction_h3_start": "Getting started",
+  "instruction_start_steps": [
+    "Make sure this plugin is enabled in the AutoJs6 Plugin Center.",
+    "Run `console.log(pinyin.simple(\"拼音\"))` in a script. An output of `pinyin` means the plugin is ready to use. More examples follow below."
+  ],
+  "instruction_h3_script": "Using it in scripts",
+  "instruction_p_script": "`pinyin.convert` returns a two-dimensional array with a group of candidate readings for each character; `pinyin.simple` returns a joined string:",
+  "instruction_p_script_heteronym": "Pass `heteronym: true` to get every reading of heteronyms. The `compact()` method of the result expands the candidates of all characters into every reading combination:",
+  "instruction_p_script_sort": "To sort by Pinyin, pass `pinyin.compare` as the comparison function:",
+  "instruction_script_notes": [
+    "The `style` option sets the Pinyin style, such as `TONE` (zhōng, default), `TONE2` (zhong1), `NORMAL` (zhong) and `FIRST_LETTER` (z).",
+    "The `mode` option switches to surname mode (`SURNAME`) or place-name mode (`PLACE_NAME`); `segment: true` segments words before converting, which helps choose heteronym readings by phrase.",
+    "The `customDictionary` option overrides the readings of characters or phrases for a single call and is not written to the plugin dictionary.",
+    "In Node.js, load it with `require('autojs6:pinyin')`; in Bun, use `host.pinyin`. The methods are the same and all return a Promise."
+  ],
+  "instruction_h3_requirements": "Requirements",
+  "instruction_requirements": [
+    "Android {{ min_android_version }} or later, AutoJs6 6.8.0 or later.",
+    "Conversion runs offline on the device and needs no network access or extra permissions."
+  ],
+  "instruction_h3_faq": "FAQ",
+  "instruction_faq": [
+    {
+      "q": "Why calls to `pinyin` throw an exception",
+      "a": "A call throws when AutoJs6 cannot find a usable Pinyin plugin, usually because this plugin is turned off in the Plugin Center or its version is not compatible with AutoJs6. Enable or update this plugin in the Plugin Center and run the script again."
+    },
+    {
+      "q": "Differences from the Pinyin4j plugin",
+      "a": "The two plugins are independent and can be installed together. This plugin provides the `pinyin` module, returns candidate readings per character and supports word segmentation and surname and place-name modes; the Pinyin4j plugin provides the `pinyin4j` module, returns Pinyin strings and supports several romanization systems such as Wade-Giles."
+    }
+  ],
+  "instruction_p_more": "See [AutoJs6 documentation > Pinyin]({{ docs_pinyin_url }}) for all methods and options, and the [project homepage]({{ repo_url }}) for other information."
 }

@@ -1,43 +1,55 @@
-Pinyin 插件 (Pinyin Plugin) 为 AutoJs6 提供离线汉语拼音转换能力. 安装后, 脚本可通过全局对象 `pinyin` 将中文文本转换为多种风格的拼音, 支持多音字候选, 词组词典, Jieba 分词与姓氏模式, 适用于排序, 检索, 首字母索引, 注音标注等自动化场景.
+Pinyin 插件为 AutoJs6 脚本提供离线的汉语拼音转换. 脚本通过全局模块 `pinyin` 把中文转换为带声调, 数字声调或首字母等风格的拼音, 并支持多音字, 分词, 姓氏与地名模式, 适用于排序, 检索与首字母索引.
 
-### 快速上手
+### 开始使用
 
-基础转换: `convert` 返回二维候选数组, `simple` 返回紧凑字符串:
+1. 确认 AutoJs6 插件中心里本插件已启用.
+2. 在脚本中运行 `console.log(pinyin.simple("拼音"))`, 输出 `pinyin` 即表示插件已可使用. 更多写法见下文.
 
-```javascript
+### 在脚本中使用
+
+`pinyin.convert` 返回二维数组, 每个字对应一组候选读音; `pinyin.simple` 返回拼接后的字符串:
+
+```js
 console.log(pinyin.convert("中心"));                     // [["zhōng"], ["xīn"]]
 console.log(pinyin.convert("中心", { style: "TONE2" })); // [["zhong1"], ["xin1"]]
 console.log(pinyin.simple("拼音插件"));                  // "pinyinchajian"
 console.log(pinyin.simple("拼音插件", true));            // "pin1yin1cha1jian4"
 ```
 
-多音字: `heteronym` 选项返回全部候选读音, `compact()` 展开为读音组合:
+传入 `heteronym: true` 可取得多音字的全部读音, 结果的 `compact()` 方法把各字的候选展开为全部读音组合:
 
-```javascript
+```js
 let result = pinyin.convert("重庆", { heteronym: true });
 console.log(result);
 console.log(result.compact());
 ```
 
-### 拼音风格
+按拼音排序时, 把 `pinyin.compare` 作为比较函数:
 
-`style` 选项控制拼音输出风格, 以 "中" (zhōng) 为例:
-
-```text
-TONE (zhōng)  TONE2 (zhong1)  TO3NE (zho1ng)
-NORMAL (zhong)  INITIALS (zh)  FIRST_LETTER (z)
+```js
+let names = ["张三", "李四", "王五"];
+names.sort(pinyin.compare);
+console.log(names);
 ```
 
-支持的选项包括 `style` (拼音风格), `mode` (普通/姓氏/地名模式), `segment` (分词), `heteronym` (多音字), `group` (词组合并) 与仅当前调用生效的 `customDictionary` 读音覆盖.
+- `style` 选项决定拼音风格, 例如 `TONE` (zhōng, 默认), `TONE2` (zhong1), `NORMAL` (zhong) 与 `FIRST_LETTER` (z) 等.
+- `mode` 选项可切换为姓氏模式 (`SURNAME`) 或地名模式 (`PLACE_NAME`); `segment: true` 先分词再转换, 有助于按词组确定多音字的读音.
+- `customDictionary` 选项为单次调用覆盖字或词组的读音, 不会写入插件词典.
+- Node.js 中使用 `require('autojs6:pinyin')` 加载, Bun 中通过 `host.pinyin` 使用, 方法相同, 均返回 Promise.
 
-### 快速自检
+### 运行要求
 
-安装并启用插件后, 运行以下单行脚本:
+- Android 7.0 或更高版本, AutoJs6 6.8.0 或更高版本.
+- 转换在本机离线完成, 不需要网络与额外权限.
 
-```javascript
-console.log(pinyin.simple("拼音"));
-```
+### 常见问题
 
-输出 `pinyin` 即表示插件已正常工作.
+**调用 `pinyin` 时抛出异常的原因**
 
-更多用法与选项说明可参阅 [AutoJs6 Pinyin 文档](https://docs.autojs6.com/#/pinyin) 与 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin).
+AutoJs6 找不到可用的 Pinyin 插件时调用会抛出异常, 通常是本插件在插件中心被关闭, 或版本与 AutoJs6 不兼容. 在插件中心启用或更新本插件后重新运行脚本即可.
+
+**与 Pinyin4j 插件的区别**
+
+两者相互独立, 可以同时安装. 本插件提供 `pinyin` 模块, 返回逐字的候选读音, 支持分词与姓氏, 地名模式; Pinyin4j 插件提供 `pinyin4j` 模块, 返回拼音字符串, 并支持威妥玛等多种罗马化体系.
+
+完整的方法与选项见 [AutoJs6 文档 > 拼音](https://docs.autojs6.com/#/pinyin), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin).

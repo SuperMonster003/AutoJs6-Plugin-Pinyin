@@ -1,43 +1,55 @@
-The Pinyin Plugin provides AutoJs6 with offline Chinese-to-Pinyin conversion. Once installed, scripts can use the global `pinyin` object to convert Chinese text into Pinyin in multiple styles, with support for heteronym candidates, a phrase dictionary, Jieba word segmentation and a surname mode, making it useful for sorting, searching, initial-letter indexing, phonetic annotation and other automation scenarios.
+The Pinyin plugin gives AutoJs6 scripts offline Chinese-to-Pinyin conversion. Through the global module `pinyin`, scripts convert Chinese text into Pinyin with tone marks, tone numbers, initial letters and other styles, with support for heteronyms, word segmentation and surname and place-name modes. It is useful for sorting, searching and initial-letter indexing.
 
-### Quick start
+### Getting started
 
-Basic conversion: `convert` returns a 2D candidate array, `simple` returns a compact string:
+1. Make sure this plugin is enabled in the AutoJs6 Plugin Center.
+2. Run `console.log(pinyin.simple("拼音"))` in a script. An output of `pinyin` means the plugin is ready to use. More examples follow below.
 
-```javascript
+### Using it in scripts
+
+`pinyin.convert` returns a two-dimensional array with a group of candidate readings for each character; `pinyin.simple` returns a joined string:
+
+```js
 console.log(pinyin.convert("中心"));                     // [["zhōng"], ["xīn"]]
 console.log(pinyin.convert("中心", { style: "TONE2" })); // [["zhong1"], ["xin1"]]
 console.log(pinyin.simple("拼音插件"));                  // "pinyinchajian"
 console.log(pinyin.simple("拼音插件", true));            // "pin1yin1cha1jian4"
 ```
 
-Heteronyms: the `heteronym` option returns all candidate readings and `compact()` expands the combinations:
+Pass `heteronym: true` to get every reading of heteronyms. The `compact()` method of the result expands the candidates of all characters into every reading combination:
 
-```javascript
+```js
 let result = pinyin.convert("重庆", { heteronym: true });
 console.log(result);
 console.log(result.compact());
 ```
 
-### Pinyin styles
+To sort by Pinyin, pass `pinyin.compare` as the comparison function:
 
-The `style` option controls the output style, illustrated with "中" (zhōng):
-
-```text
-TONE (zhōng)  TONE2 (zhong1)  TO3NE (zho1ng)
-NORMAL (zhong)  INITIALS (zh)  FIRST_LETTER (z)
+```js
+let names = ["张三", "李四", "王五"];
+names.sort(pinyin.compare);
+console.log(names);
 ```
 
-Supported options include `style` (Pinyin style), `mode` (normal/surname/place-name), `segment` (word segmentation), `heteronym` (all candidate readings), `group` (merge by words) and per-call `customDictionary` reading overrides.
+- The `style` option sets the Pinyin style, such as `TONE` (zhōng, default), `TONE2` (zhong1), `NORMAL` (zhong) and `FIRST_LETTER` (z).
+- The `mode` option switches to surname mode (`SURNAME`) or place-name mode (`PLACE_NAME`); `segment: true` segments words before converting, which helps choose heteronym readings by phrase.
+- The `customDictionary` option overrides the readings of characters or phrases for a single call and is not written to the plugin dictionary.
+- In Node.js, load it with `require('autojs6:pinyin')`; in Bun, use `host.pinyin`. The methods are the same and all return a Promise.
 
-### Self check
+### Requirements
 
-After installing and enabling the plugin, run this one-liner:
+- Android 7.0 or later, AutoJs6 6.8.0 or later.
+- Conversion runs offline on the device and needs no network access or extra permissions.
 
-```javascript
-console.log(pinyin.simple("拼音"));
-```
+### FAQ
 
-An output of `pinyin` means the plugin is working properly.
+**Why calls to `pinyin` throw an exception**
 
-For more usage and option details, refer to the [AutoJs6 Pinyin documentation](https://docs.autojs6.com/#/pinyin) and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin).
+A call throws when AutoJs6 cannot find a usable Pinyin plugin, usually because this plugin is turned off in the Plugin Center or its version is not compatible with AutoJs6. Enable or update this plugin in the Plugin Center and run the script again.
+
+**Differences from the Pinyin4j plugin**
+
+The two plugins are independent and can be installed together. This plugin provides the `pinyin` module, returns candidate readings per character and supports word segmentation and surname and place-name modes; the Pinyin4j plugin provides the `pinyin4j` module, returns Pinyin strings and supports several romanization systems such as Wade-Giles.
+
+See [AutoJs6 documentation > Pinyin](https://docs.autojs6.com/#/pinyin) for all methods and options, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) for other information.

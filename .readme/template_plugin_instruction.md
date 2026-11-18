@@ -1,43 +1,44 @@
-{{ p_introduction_what }}
+{{ instruction_p_what }}
 
-### {{ h3_quick_start }}
+### {{ instruction_h3_start }}
 
-{{ p_quick_start_basic }}:
+{{ placeholder_instruction_start_steps }}
 
-```javascript
+### {{ instruction_h3_script }}
+
+{{ instruction_p_script }}
+
+```js
 console.log(pinyin.convert("中心"));                     // [["zhōng"], ["xīn"]]
 console.log(pinyin.convert("中心", { style: "TONE2" })); // [["zhong1"], ["xin1"]]
 console.log(pinyin.simple("拼音插件"));                  // "pinyinchajian"
 console.log(pinyin.simple("拼音插件", true));            // "pin1yin1cha1jian4"
 ```
 
-{{ p_quick_start_heteronym }}:
+{{ instruction_p_script_heteronym }}
 
-```javascript
+```js
 let result = pinyin.convert("重庆", { heteronym: true });
 console.log(result);
 console.log(result.compact());
 ```
 
-### {{ h3_styles }}
+{{ instruction_p_script_sort }}
 
-{{ p_styles_intro }}:
-
-```text
-TONE (zhōng)  TONE2 (zhong1)  TO3NE (zho1ng)
-NORMAL (zhong)  INITIALS (zh)  FIRST_LETTER (z)
+```js
+let names = ["张三", "李四", "王五"];
+names.sort(pinyin.compare);
+console.log(names);
 ```
 
-{{ p_instruction_options }}
+{{ placeholder_instruction_script_notes }}
 
-### {{ h3_self_check }}
+### {{ instruction_h3_requirements }}
 
-{{ p_self_check_intro }}:
+{{ placeholder_instruction_requirements }}
 
-```javascript
-console.log(pinyin.simple("拼音"));
-```
+### {{ instruction_h3_faq }}
 
-{{ p_self_check_result }}
+{{ placeholder_instruction_faq }}
 
-{{ p_instruction_docs }}
+{{ instruction_p_more }}

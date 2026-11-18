@@ -167,6 +167,37 @@
   "text_link_pinyin4j_plugin": "姉妹プラグイン Pinyin4j",
   "text_link_hotoo_pinyin": "pinyin ライブラリ (API 設計の参考)",
   "text_link_jieba_analysis": "jieba-analysis プロジェクト",
-  "p_instruction_options": "サポートされるオプションには `style` (ピンインスタイル), `mode` (通常/姓氏/地名モード), `segment` (単語分割), `heteronym` (多音字), `group` (フレーズ結合), 現在の呼び出しだけに適用する `customDictionary` があります.",
-  "p_instruction_docs": "より詳しい使い方とオプションの説明は [AutoJs6 Pinyin ドキュメント]({{ docs_pinyin_url }}) と [プロジェクトホームページ]({{ repo_url }}) を参照してください."
+  "instruction_p_what": "Pinyin プラグインは AutoJs6 のスクリプトにオフラインの中国語ピンイン変換を提供します. スクリプトはグローバルモジュール `pinyin` を通じて, 中国語を声調記号付き, 数字声調, 頭文字などのスタイルのピンインに変換でき, 多音字, 単語分割, 姓氏モードと地名モードにも対応します. ソート, 検索, 頭文字インデックスに役立ちます.",
+  "instruction_h3_start": "はじめに",
+  "instruction_start_steps": [
+    "AutoJs6 のプラグインセンターで本プラグインが有効になっていることを確認します.",
+    "スクリプトで `console.log(pinyin.simple(\"拼音\"))` を実行し, `pinyin` と出力されればプラグインを使用できます. その他の書き方は以下を参照してください."
+  ],
+  "instruction_h3_script": "スクリプトでの使い方",
+  "instruction_p_script": "`pinyin.convert` は文字ごとに読みの候補をまとめた 2 次元配列を, `pinyin.simple` は連結した文字列を返します:",
+  "instruction_p_script_heteronym": "`heteronym: true` を渡すと多音字のすべての読みを取得できます. 結果の `compact()` メソッドは各文字の候補をすべての読みの組み合わせに展開します:",
+  "instruction_p_script_sort": "ピンイン順に並べ替えるには, `pinyin.compare` を比較関数として渡します:",
+  "instruction_script_notes": [
+    "`style` オプションはピンインのスタイルを決めます. 例えば `TONE` (zhōng, 既定), `TONE2` (zhong1), `NORMAL` (zhong), `FIRST_LETTER` (z) などです.",
+    "`mode` オプションで姓氏モード (`SURNAME`) または地名モード (`PLACE_NAME`) に切り替えられます. `segment: true` は単語分割してから変換し, 語句に応じて多音字の読みを決めるのに役立ちます.",
+    "`customDictionary` オプションは 1 回の呼び出しに限って文字や語句の読みを上書きし, プラグインの辞書には書き込みません.",
+    "Node.js では `require('autojs6:pinyin')` で読み込み, Bun では `host.pinyin` を使います. メソッドは同じで, いずれも Promise を返します."
+  ],
+  "instruction_h3_requirements": "動作要件",
+  "instruction_requirements": [
+    "Android {{ min_android_version }} 以降, AutoJs6 6.8.0 以降.",
+    "変換は端末上でオフラインで行われ, ネットワークや追加の権限は不要です."
+  ],
+  "instruction_h3_faq": "よくある質問",
+  "instruction_faq": [
+    {
+      "q": "`pinyin` の呼び出しで例外が発生する理由",
+      "a": "AutoJs6 が使用可能な Pinyin プラグインを見つけられないと, 呼び出しは例外を投げます. 多くの場合, 本プラグインがプラグインセンターでオフになっているか, バージョンが AutoJs6 と互換性がありません. プラグインセンターで本プラグインを有効にするか更新してから, スクリプトを再実行してください."
+    },
+    {
+      "q": "Pinyin4j プラグインとの違い",
+      "a": "両者は独立しており, 同時にインストールできます. 本プラグインは `pinyin` モジュールを提供し, 文字ごとの読みの候補を返し, 単語分割, 姓氏モード, 地名モードに対応します. Pinyin4j プラグインは `pinyin4j` モジュールを提供し, ピンインの文字列を返し, ウェード式など複数のローマ字表記体系に対応します."
+    }
+  ],
+  "instruction_p_more": "すべてのメソッドとオプションは [AutoJs6 ドキュメント > ピンイン]({{ docs_pinyin_url }}) を, その他の情報は [プロジェクトホームページ]({{ repo_url }}) を参照してください."
 }
