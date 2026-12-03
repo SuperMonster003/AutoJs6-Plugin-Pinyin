@@ -84,7 +84,7 @@
     },
     {
       "q": "多音字讀音不符合預期?",
-      "a": "預設按單字首選讀音轉換. 建議開啟 `segment` 選項借助詞組詞典與分詞消歧 (如 `pinyin.simple(text, false, true)`); 需要全部候選時使用 `heteronym` 選項. 若常用詞讀音仍不正確, 歡迎透過 [Issues]({{ repo_url }}/issues) 回報以完善詞典."
+      "a": "預設按單字首選讀音轉換. 建議開啟 `segment` 選項借助詞組詞典與分詞消歧 (如 `pinyin.simple(text, false, true)`); 需要全部候選時使用 `heteronym` 選項."
     },
     {
       "q": "與姊妹外掛 Pinyin4j 如何選擇?",
@@ -145,7 +145,7 @@
   "p_plugin_interface": "以下資訊面向 AutoJs6 主程式與外掛開發者, 主程式透過這些識別碼發現外掛並完成能力協商",
   "p_contract_service": "`PinyinPluginService` 回應 `{{ discovery_action }}` action (category `{{ discovery_category }}`), 透過 AIDL 介面 `{{ binder_interface }}` 公開 5 個方法; `convert` 與 `fromPhrase` 以 JSON 字串回傳二維陣列, 選項經 `Bundle` 傳遞 (鍵: `mode` / `style` / `segment` / `heteronym` / `group` / `custom_dictionary_json`). 自訂詞典需要 `pinyin.customDictionary.v1` capability. 服務與 `WakeActivity` 均受 `org.autojs.permission.PLUGIN` 權限保護, 第三方應用程式無法直接呼叫.",
   "h3_roadmap": "開發路線圖",
-  "p_roadmap": "外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋地名模式, 詞典演進, 自訂詞典, 效能最佳化與持續整合等方向. 未勾選條目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.",
+  "p_roadmap": "外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋地名模式, 詞典演進, 自訂詞典, 效能最佳化與持續整合等方向. 未勾選條目表示規劃意向而非目前版本能力.",
   "text_link_roadmap": "檢視 ROADMAP.md",
   "h3_release_history": "發行歷史",
   "h5_for_more_release_history": "更多發行歷史可參閱",

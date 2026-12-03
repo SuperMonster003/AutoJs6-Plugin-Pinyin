@@ -225,7 +225,7 @@ AutoJs6 내부 빌드가 3923 이상인지, 그리고 플러그인 센터에서 
 
 #### 다음자 발음이 기대와 다릅니다?
 
-기본값으로는 글자마다 첫 번째 발음으로 변환합니다. `segment` 옵션을 켜서 어구 사전과 단어 분할로 발음을 가려내는 것을 권장합니다 (예: `pinyin.simple(text, false, true)`); 모든 후보가 필요하면 `heteronym` 옵션을 사용하세요. 자주 쓰는 단어의 발음이 여전히 틀리면 [Issues](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/issues) 로 알려 주시면 사전 개선에 반영하겠습니다.
+기본값으로는 글자마다 첫 번째 발음으로 변환합니다. `segment` 옵션을 켜서 어구 사전과 단어 분할로 발음을 가려내는 것을 권장합니다 (예: `pinyin.simple(text, false, true)`); 모든 후보가 필요하면 `heteronym` 옵션을 사용하세요.
 
 #### 자매 플러그인 Pinyin4j 와는 어떻게 선택하나요?
 
@@ -310,7 +310,7 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
-플러그인의 기능 계획과 완료 현황은 ROADMAP.md 에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 수용 기준이 첨부되어 지명 모드, 사전 발전, 사용자 정의 사전, 성능 최적화, 지속적 통합 등의 방향을 다룹니다. 체크되지 않은 항목은 계획 의도일 뿐 현재 버전의 기능이 아니며, Issues 를 통한 토론을 환영합니다.
+플러그인의 기능 계획과 완료 현황은 ROADMAP.md 에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 수용 기준이 첨부되어 지명 모드, 사전 발전, 사용자 정의 사전, 성능 최적화, 지속적 통합 등의 방향을 다룹니다. 체크되지 않은 항목은 계획 의도일 뿐 현재 버전의 기능이 아닙니다.
 
 - [ROADMAP.md 보기](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/blob/master/ROADMAP.md)
 

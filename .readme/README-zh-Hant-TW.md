@@ -225,7 +225,7 @@ console.log(pinyin.simple("拼音"));
 
 #### 多音字讀音不符合預期?
 
-預設按單字首選讀音轉換. 建議開啟 `segment` 選項借助詞組詞典與分詞消歧 (如 `pinyin.simple(text, false, true)`); 需要全部候選時使用 `heteronym` 選項. 若常用詞讀音仍不正確, 歡迎透過 [Issues](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/issues) 回報以完善詞典.
+預設按單字首選讀音轉換. 建議開啟 `segment` 選項借助詞組詞典與分詞消歧 (如 `pinyin.simple(text, false, true)`); 需要全部候選時使用 `heteronym` 選項.
 
 #### 與姊妹外掛 Pinyin4j 如何選擇?
 
@@ -310,7 +310,7 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
-外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋地名模式, 詞典演進, 自訂詞典, 效能最佳化與持續整合等方向. 未勾選條目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.
+外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋地名模式, 詞典演進, 自訂詞典, 效能最佳化與持續整合等方向. 未勾選條目表示規劃意向而非目前版本能力.
 
 - [檢視 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/blob/master/ROADMAP.md)
 

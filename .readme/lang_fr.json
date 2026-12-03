@@ -84,7 +84,7 @@
     },
     {
       "q": "Un caractère polyphone n'est pas converti comme prévu?",
-      "a": "Par défaut, la première lecture de chaque caractère isolé est utilisée. Activez l'option `segment` pour désambiguïser via le dictionnaire de mots et la segmentation (par exemple `pinyin.simple(text, false, true)`), ou utilisez l'option `heteronym` pour obtenir tous les candidats. Si un mot courant reste mal lu, signalez-le via [Issues]({{ repo_url }}/issues) afin d'améliorer les dictionnaires."
+      "a": "Par défaut, la première lecture de chaque caractère isolé est utilisée. Activez l'option `segment` pour désambiguïser via le dictionnaire de mots et la segmentation (par exemple `pinyin.simple(text, false, true)`), ou utilisez l'option `heteronym` pour obtenir tous les candidats."
     },
     {
       "q": "Comment choisir entre ce plugin et son frère Pinyin4j?",
@@ -145,7 +145,7 @@
   "p_plugin_interface": "Les informations suivantes s'adressent aux développeurs de l'hôte AutoJs6 et de plugins; l'hôte utilise ces identifiants pour découvrir le plugin et négocier les capacités",
   "p_contract_service": "`PinyinPluginService` répond à l'action `{{ discovery_action }}` (catégorie `{{ discovery_category }}`) et expose 5 méthodes via l'interface AIDL `{{ binder_interface }}`; `convert` et `fromPhrase` renvoient des tableaux 2D sous forme de chaînes JSON, et les options transitent dans un `Bundle` (clés: `mode` / `style` / `segment` / `heteronym` / `group` / `custom_dictionary_json`). Les dictionnaires personnalisés exigent la capacité `pinyin.customDictionary.v1`. Le service et `WakeActivity` sont protégés par la permission `org.autojs.permission.PLUGIN`, les applications tierces ne peuvent donc pas les appeler directement.",
   "h3_roadmap": "Feuille De Route",
-  "p_roadmap": "Les capacités prévues du plugin et leur avancement sont maintenus sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec critères d'acceptation, couvrant le mode toponymes, l'évolution des dictionnaires, les dictionnaires personnalisés, les performances et l'intégration continue. Les éléments non cochés expriment une intention et non des capacités actuelles; les discussions via Issues sont bienvenues.",
+  "p_roadmap": "Les capacités prévues du plugin et leur avancement sont maintenus sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec critères d'acceptation, couvrant le mode toponymes, l'évolution des dictionnaires, les dictionnaires personnalisés, les performances et l'intégration continue. Les éléments non cochés expriment une intention et non des capacités actuelles.",
   "text_link_roadmap": "Voir ROADMAP.md",
   "h3_release_history": "Historique Des Versions",
   "h5_for_more_release_history": "Pour plus d'historique des versions",

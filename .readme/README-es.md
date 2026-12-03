@@ -225,7 +225,7 @@ Es lo esperado. El plugin no tiene interfaz propia ni crea icono de lanzador; tr
 
 #### ¿Un carácter polifónico no se convierte como espera?
 
-De forma predeterminada se usa la primera lectura de cada carácter aislado. Active la opción `segment` para desambiguar mediante el diccionario de palabras y la segmentación (por ejemplo `pinyin.simple(text, false, true)`), o use la opción `heteronym` para obtener todos los candidatos. Si una palabra común sigue leyéndose mal, infórmelo mediante [Issues](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/issues) para mejorar los diccionarios.
+De forma predeterminada se usa la primera lectura de cada carácter aislado. Active la opción `segment` para desambiguar mediante el diccionario de palabras y la segmentación (por ejemplo `pinyin.simple(text, false, true)`), o use la opción `heteronym` para obtener todos los candidatos.
 
 #### ¿Cómo elijo entre este plugin y su hermano Pinyin4j?
 
@@ -310,7 +310,7 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
-Las capacidades planificadas del plugin y su avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, cubriendo el modo de topónimos, la evolución de los diccionarios, los diccionarios personalizados, el rendimiento y la integración continua. Los elementos sin marcar expresan intención y no capacidades actuales; la discusión mediante Issues es bienvenida.
+Las capacidades planificadas del plugin y su avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, cubriendo el modo de topónimos, la evolución de los diccionarios, los diccionarios personalizados, el rendimiento y la integración continua. Los elementos sin marcar expresan intención y no capacidades actuales.
 
 - [Ver ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/blob/master/ROADMAP.md)
 

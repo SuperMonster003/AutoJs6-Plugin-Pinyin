@@ -84,7 +84,7 @@
     },
     {
       "q": "A heteronym is not converted the way I expect?",
-      "a": "By default the first reading of each single character is used. Enable the `segment` option to disambiguate via the phrase dictionary and segmentation (for example `pinyin.simple(text, false, true)`), or use the `heteronym` option to get all candidates. If a common word still reads wrong, please report it via [Issues]({{ repo_url }}/issues) so the dictionaries can be improved."
+      "a": "By default the first reading of each single character is used. Enable the `segment` option to disambiguate via the phrase dictionary and segmentation (for example `pinyin.simple(text, false, true)`), or use the `heteronym` option to get all candidates."
     },
     {
       "q": "How do I choose between this plugin and its sibling Pinyin4j?",
@@ -145,7 +145,7 @@
   "p_plugin_interface": "The following information targets AutoJs6 host and plugin developers; the host uses these identifiers to discover the plugin and negotiate capabilities",
   "p_contract_service": "`PinyinPluginService` responds to the `{{ discovery_action }}` action (category `{{ discovery_category }}`) and exposes 5 methods through the AIDL interface `{{ binder_interface }}`; `convert` and `fromPhrase` return 2D arrays as JSON strings, and options travel in a `Bundle` (keys: `mode` / `style` / `segment` / `heteronym` / `group` / `custom_dictionary_json`). Custom dictionaries require the `pinyin.customDictionary.v1` capability. Both the service and `WakeActivity` are protected by the `org.autojs.permission.PLUGIN` permission, so third-party apps cannot invoke them directly.",
   "h3_roadmap": "Roadmap",
-  "p_roadmap": "The plugin capability plan and its progress are maintained as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria, covering place-name mode, dictionary evolution, custom dictionaries, performance and continuous integration. Unchecked items express intent rather than current capabilities; feel free to join the discussion via Issues.",
+  "p_roadmap": "The plugin capability plan and its progress are maintained as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria, covering place-name mode, dictionary evolution, custom dictionaries, performance and continuous integration. Unchecked items express intent rather than current capabilities.",
   "text_link_roadmap": "View ROADMAP.md",
   "h3_release_history": "Release history",
   "h5_for_more_release_history": "For more release history, refer to",

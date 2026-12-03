@@ -84,7 +84,7 @@
     },
     {
       "q": "多音字の読みが期待どおりになりません?",
-      "a": "既定では単漢字の第一候補の読みで変換します. `segment` オプションを有効にしてフレーズ辞書と単語分割による曖昧さの解消を利用することをお勧めします (例: `pinyin.simple(text, false, true)`); 全候補が必要な場合は `heteronym` オプションを使用してください. よく使う語の読みがそれでも正しくない場合は, [Issues]({{ repo_url }}/issues) からのフィードバックで辞書の改善にご協力ください."
+      "a": "既定では単漢字の第一候補の読みで変換します. `segment` オプションを有効にしてフレーズ辞書と単語分割による曖昧さの解消を利用することをお勧めします (例: `pinyin.simple(text, false, true)`); 全候補が必要な場合は `heteronym` オプションを使用してください."
     },
     {
       "q": "姉妹プラグイン Pinyin4j とどちらを選べばよいですか?",
@@ -145,7 +145,7 @@
   "p_plugin_interface": "以下の情報は AutoJs6 ホストとプラグイン開発者向けです. ホストはこれらの識別子でプラグインを検出し, 機能ネゴシエーションを行います",
   "p_contract_service": "`PinyinPluginService` は `{{ discovery_action }}` action (category `{{ discovery_category }}`) に応答し, AIDL インターフェース `{{ binder_interface }}` を通じて 5 つのメソッドを公開します; `convert` と `fromPhrase` は 2 次元配列を JSON 文字列で返し, オプションは `Bundle` で渡されます (キー: `mode` / `style` / `segment` / `heteronym` / `group` / `custom_dictionary_json`). カスタム辞書には `pinyin.customDictionary.v1` capability が必要です. サービスと `WakeActivity` はいずれも `org.autojs.permission.PLUGIN` 権限で保護され, サードパーティアプリから直接呼び出せません.",
   "h3_roadmap": "開発ロードマップ",
-  "p_roadmap": "プラグインの機能計画と完了状況は, マイルストーンごとに受け入れ条件付きで整理されたチェック可能なリストとして ROADMAP.md で管理されており, 地名モード, 辞書の進化, カスタム辞書, パフォーマンス最適化, 継続的インテグレーションなどの方向を扱います. 未チェックの項目は計画中の意向であり現行バージョンの機能ではありません. Issues での議論を歓迎します.",
+  "p_roadmap": "プラグインの機能計画と完了状況は, マイルストーンごとに受け入れ条件付きで整理されたチェック可能なリストとして ROADMAP.md で管理されており, 地名モード, 辞書の進化, カスタム辞書, パフォーマンス最適化, 継続的インテグレーションなどの方向を扱います. 未チェックの項目は計画中の意向であり現行バージョンの機能ではありません.",
   "text_link_roadmap": "ROADMAP.md を見る",
   "h3_release_history": "リリース履歴",
   "h5_for_more_release_history": "その他のリリース履歴は以下を参照",

@@ -225,7 +225,7 @@ C'est normal. Le plugin n'a pas d'interface autonome et ne crée pas d'icône de
 
 #### Un caractère polyphone n'est pas converti comme prévu?
 
-Par défaut, la première lecture de chaque caractère isolé est utilisée. Activez l'option `segment` pour désambiguïser via le dictionnaire de mots et la segmentation (par exemple `pinyin.simple(text, false, true)`), ou utilisez l'option `heteronym` pour obtenir tous les candidats. Si un mot courant reste mal lu, signalez-le via [Issues](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/issues) afin d'améliorer les dictionnaires.
+Par défaut, la première lecture de chaque caractère isolé est utilisée. Activez l'option `segment` pour désambiguïser via le dictionnaire de mots et la segmentation (par exemple `pinyin.simple(text, false, true)`), ou utilisez l'option `heteronym` pour obtenir tous les candidats.
 
 #### Comment choisir entre ce plugin et son frère Pinyin4j?
 
@@ -310,7 +310,7 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
-Les capacités prévues du plugin et leur avancement sont maintenus sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec critères d'acceptation, couvrant le mode toponymes, l'évolution des dictionnaires, les dictionnaires personnalisés, les performances et l'intégration continue. Les éléments non cochés expriment une intention et non des capacités actuelles; les discussions via Issues sont bienvenues.
+Les capacités prévues du plugin et leur avancement sont maintenus sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec critères d'acceptation, couvrant le mode toponymes, l'évolution des dictionnaires, les dictionnaires personnalisés, les performances et l'intégration continue. Les éléments non cochés expriment une intention et non des capacités actuelles.
 
 - [Voir ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/blob/master/ROADMAP.md)
 

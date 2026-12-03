@@ -225,7 +225,7 @@ This is expected. The plugin has no standalone UI and creates no launcher icon; 
 
 #### A heteronym is not converted the way I expect?
 
-By default the first reading of each single character is used. Enable the `segment` option to disambiguate via the phrase dictionary and segmentation (for example `pinyin.simple(text, false, true)`), or use the `heteronym` option to get all candidates. If a common word still reads wrong, please report it via [Issues](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/issues) so the dictionaries can be improved.
+By default the first reading of each single character is used. Enable the `segment` option to disambiguate via the phrase dictionary and segmentation (for example `pinyin.simple(text, false, true)`), or use the `heteronym` option to get all candidates.
 
 #### How do I choose between this plugin and its sibling Pinyin4j?
 
@@ -310,7 +310,7 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
-The plugin capability plan and its progress are maintained as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria, covering place-name mode, dictionary evolution, custom dictionaries, performance and continuous integration. Unchecked items express intent rather than current capabilities; feel free to join the discussion via Issues.
+The plugin capability plan and its progress are maintained as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria, covering place-name mode, dictionary evolution, custom dictionaries, performance and continuous integration. Unchecked items express intent rather than current capabilities.
 
 - [View ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin/blob/master/ROADMAP.md)
 

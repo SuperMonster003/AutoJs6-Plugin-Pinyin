@@ -84,7 +84,7 @@
     },
     {
       "q": "다음자 발음이 기대와 다릅니다?",
-      "a": "기본값으로는 글자마다 첫 번째 발음으로 변환합니다. `segment` 옵션을 켜서 어구 사전과 단어 분할로 발음을 가려내는 것을 권장합니다 (예: `pinyin.simple(text, false, true)`); 모든 후보가 필요하면 `heteronym` 옵션을 사용하세요. 자주 쓰는 단어의 발음이 여전히 틀리면 [Issues]({{ repo_url }}/issues) 로 알려 주시면 사전 개선에 반영하겠습니다."
+      "a": "기본값으로는 글자마다 첫 번째 발음으로 변환합니다. `segment` 옵션을 켜서 어구 사전과 단어 분할로 발음을 가려내는 것을 권장합니다 (예: `pinyin.simple(text, false, true)`); 모든 후보가 필요하면 `heteronym` 옵션을 사용하세요."
     },
     {
       "q": "자매 플러그인 Pinyin4j 와는 어떻게 선택하나요?",
@@ -145,7 +145,7 @@
   "p_plugin_interface": "다음 정보는 AutoJs6 호스트와 플러그인 개발자를 위한 것으로, 호스트는 이 식별자들로 플러그인을 발견하고 기능을 협상합니다",
   "p_contract_service": "`PinyinPluginService` 는 `{{ discovery_action }}` action (category `{{ discovery_category }}`) 에 응답하며, AIDL 인터페이스 `{{ binder_interface }}` 를 통해 5 개 메서드를 노출합니다; `convert` 와 `fromPhrase` 는 2차원 배열을 JSON 문자열로 반환하고, 옵션은 `Bundle` 로 전달됩니다 (키: `mode` / `style` / `segment` / `heteronym` / `group` / `custom_dictionary_json`). 사용자 사전에는 `pinyin.customDictionary.v1` capability 가 필요합니다. 서비스와 `WakeActivity` 는 모두 `org.autojs.permission.PLUGIN` 권한으로 보호되어 서드파티 앱이 직접 호출할 수 없습니다.",
   "h3_roadmap": "개발 로드맵",
-  "p_roadmap": "플러그인의 기능 계획과 완료 현황은 ROADMAP.md 에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 수용 기준이 첨부되어 지명 모드, 사전 발전, 사용자 정의 사전, 성능 최적화, 지속적 통합 등의 방향을 다룹니다. 체크되지 않은 항목은 계획 의도일 뿐 현재 버전의 기능이 아니며, Issues 를 통한 토론을 환영합니다.",
+  "p_roadmap": "플러그인의 기능 계획과 완료 현황은 ROADMAP.md 에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 수용 기준이 첨부되어 지명 모드, 사전 발전, 사용자 정의 사전, 성능 최적화, 지속적 통합 등의 방향을 다룹니다. 체크되지 않은 항목은 계획 의도일 뿐 현재 버전의 기능이 아닙니다.",
   "text_link_roadmap": "ROADMAP.md 보기",
   "h3_release_history": "릴리스 기록",
   "h5_for_more_release_history": "더 많은 릴리스 기록은 다음을 참고",
