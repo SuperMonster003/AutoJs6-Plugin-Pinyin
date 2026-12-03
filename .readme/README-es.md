@@ -320,6 +320,13 @@ Las capacidades planificadas del plugin y su avance se mantienen como una lista 
 
 ******
 
+#### v1.0.6
+
+_2026/12/03_
+
+- `Mejora` Se reescribieron las instrucciones del Centro de plugins en cuatro partes: primeros pasos, uso en scripts, requisitos y preguntas frecuentes
+- `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 #### v1.0.5
 
 _2026/11/18_
@@ -331,13 +338,6 @@ _2026/11/18_
 _2026/11/04_
 
 - `Mejora` Los iconos de información de la aplicación de Android comparten las imágenes y los fondos claros y oscuros de Icon Studio, conservando las imágenes transparentes del centro de plugins y las opciones del lanzador
-
-#### v1.0.3
-
-_2026/09/19_
-
-- `Corrección` Advertencias de lectura de SDK XML v4 con AGP 9.1 y comprobaciones de alineación nativa de APK activadas por error al ensamblar pruebas unitarias JVM, mediante los plugins de compilación compartidos 1.8.3
-- `Mejora` compileSdk y targetSdk suben a 37 (Android 17); el comportamiento del plugin no depende del nuevo objetivo
 
 ##### Para más historial de versiones
 
@@ -381,7 +381,7 @@ Comprobar que las fuentes de la documentación multilingüe y los archivos gener
 py .python\generate_markdown.py --check
 ```
 
-Los parámetros de compilación están centralizados en `version.properties`: SDK mínimo 24 (Android 7.0), SDK objetivo 37, versión actual 1.0.5.
+Los parámetros de compilación están centralizados en `version.properties`: SDK mínimo 24 (Android 7.0), SDK objetivo 37, versión actual 1.0.6.
 
 ******
 

@@ -320,6 +320,13 @@ The plugin capability plan and its progress are maintained as a checkable list i
 
 ******
 
+#### v1.0.6
+
+_2026/12/03_
+
+- `Improvement` Rewrote the instructions shown in Plugin Center in four parts: getting started, using it in scripts, requirements and FAQ
+- `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
+
 #### v1.0.5
 
 _2026/11/18_
@@ -331,13 +338,6 @@ _2026/11/18_
 _2026/11/04_
 
 - `Improvement` Android App info icons share Icon Studio artwork and light/dark backgrounds while preserving transparent Plugin Center artwork and existing launcher choices
-
-#### v1.0.3
-
-_2026/09/19_
-
-- `Fix` SDK XML v4 parsing warnings with AGP 9.1 and APK native alignment checks incorrectly triggered by JVM unit-test assembly tasks, using shared build plugins 1.8.3
-- `Improvement` Raise compileSdk and targetSdk to 37 (Android 17); the plugin's behavior does not depend on the new target
 
 ##### For more release history, refer to
 
@@ -381,7 +381,7 @@ Verify that the multilingual documentation sources and generated artifacts are i
 py .python\generate_markdown.py --check
 ```
 
-Build parameters are centralized in `version.properties`: minimum SDK 24 (Android 7.0), target SDK 37, current version 1.0.5.
+Build parameters are centralized in `version.properties`: minimum SDK 24 (Android 7.0), target SDK 37, current version 1.0.6.
 
 ******
 

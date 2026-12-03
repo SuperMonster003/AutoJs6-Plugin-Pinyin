@@ -320,6 +320,13 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
+#### v1.0.6
+
+_2026/12/03_
+
+- `優化` 外掛中心中的使用說明重新撰寫, 分為開始使用, 在指令碼中使用, 執行需求與常見問題四部分
+- `優化` 指向 autojs6.com 的連結改為 GitHub 上的網址 (該網域將於 2027 年 3 月到期)
+
 #### v1.0.5
 
 _2026/11/18_
@@ -331,13 +338,6 @@ _2026/11/18_
 _2026/11/04_
 
 - `優化` Android 系統應用程式資訊圖示與圖示工作台共用圖稿及明暗底色, 保留外掛程式中心透明圖稿與現有啟動器選項
-
-#### v1.0.3
-
-_2026/09/19_
-
-- `修復` AGP 9.1 建置時的 SDK XML v4 解析警告及 JVM 單元測試組裝工作誤觸發 APK 原生程式庫對齊檢查的問題 (共用建置外掛 1.8.3)
-- `優化` 將 compileSdk 與 targetSdk 提升到 37 (Android 17), 外掛程式行為不受新目標版本影響
 
 ##### 更多發行歷史可參閱
 
@@ -381,7 +381,7 @@ py scripts\release\prepare_release.py
 py .python\generate_markdown.py --check
 ```
 
-建置參數集中於 `version.properties`: 最低 SDK 24 (Android 7.0), 目標 SDK 37, 目前版本 1.0.5.
+建置參數集中於 `version.properties`: 最低 SDK 24 (Android 7.0), 目標 SDK 37, 目前版本 1.0.6.
 
 ******
 

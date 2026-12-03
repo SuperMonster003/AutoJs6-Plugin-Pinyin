@@ -320,6 +320,13 @@ native library: none (pure JVM, all ABIs)
 
 ******
 
+#### v1.0.6
+
+_2026/12/03_
+
+- `优化` 插件中心中的使用说明重新编写, 分为开始使用, 在脚本中使用, 运行要求与常见问题四部分
+- `优化` 指向 autojs6.com 的链接改为 GitHub 上的地址 (该域名将于 2027 年 3 月到期)
+
 #### v1.0.5
 
 _2026/11/18_
@@ -331,13 +338,6 @@ _2026/11/18_
 _2026/11/04_
 
 - `优化` Android 系统应用信息图标与图标工作台共用图稿和亮暗底色, 保留插件中心透明图稿及现有启动器选项
-
-#### v1.0.3
-
-_2026/09/19_
-
-- `修复` AGP 9.1 构建时的 SDK XML v4 解析警告, 以及 JVM 单元测试误触发 APK 原生库对齐检查的问题 (共享构建插件 1.8.3)
-- `优化` compileSdk/targetSdk 升级至 37 (Android 17)
 
 ##### 更多发行历史可参阅
 
@@ -381,7 +381,7 @@ py scripts\release\prepare_release.py
 py .python\generate_markdown.py --check
 ```
 
-构建参数集中于 `version.properties`: 最低 SDK 24 (Android 7.0), 目标 SDK 37, 当前版本 1.0.5.
+构建参数集中于 `version.properties`: 最低 SDK 24 (Android 7.0), 目标 SDK 37, 当前版本 1.0.6.
 
 ******
 
