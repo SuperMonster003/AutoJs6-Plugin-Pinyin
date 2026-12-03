@@ -322,7 +322,7 @@ The plugin capability plan and its progress are maintained as a checkable list i
 
 #### v1.0.6
 
-_2026/12/03_
+_2026/12/04_
 
 - `Improvement` Rewrote the instructions shown in Plugin Center in four parts: getting started, using it in scripts, requirements and FAQ
 - `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
