@@ -418,7 +418,7 @@ El código del proyecto está licenciado bajo la [Mozilla Public License 2.0](ht
 
 ******
 
-- Documentación de AutoJs6 Pinyin: https://docs.autojs6.com/#/pinyin
+- Documentación de AutoJs6 Pinyin: https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin
 - Proyecto AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - Plugin hermano Pinyin4j: https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j
 - Biblioteca pinyin (referencia de diseño de la API): https://github.com/hotoo/pinyin

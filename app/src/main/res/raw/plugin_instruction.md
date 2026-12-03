@@ -52,4 +52,4 @@ A call throws when AutoJs6 cannot find a usable Pinyin plugin, usually because t
 
 The two plugins are independent and can be installed together. This plugin provides the `pinyin` module, returns candidate readings per character and supports word segmentation and surname and place-name modes; the Pinyin4j plugin provides the `pinyin4j` module, returns Pinyin strings and supports several romanization systems such as Wade-Giles.
 
-See [AutoJs6 documentation > Pinyin](https://docs.autojs6.com/#/pinyin) for all methods and options, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) for other information.
+See [AutoJs6 documentation > Pinyin](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin) for all methods and options, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) for other information.

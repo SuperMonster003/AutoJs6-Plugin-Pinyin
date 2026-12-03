@@ -52,4 +52,4 @@ AutoJs6 が使用可能な Pinyin プラグインを見つけられないと, �
 
 両者は独立しており, 同時にインストールできます. 本プラグインは `pinyin` モジュールを提供し, 文字ごとの読みの候補を返し, 単語分割, 姓氏モード, 地名モードに対応します. Pinyin4j プラグインは `pinyin4j` モジュールを提供し, ピンインの文字列を返し, ウェード式など複数のローマ字表記体系に対応します.
 
-すべてのメソッドとオプションは [AutoJs6 ドキュメント > ピンイン](https://docs.autojs6.com/#/pinyin) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) を参照してください.
+すべてのメソッドとオプションは [AutoJs6 ドキュメント > ピンイン](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) を参照してください.

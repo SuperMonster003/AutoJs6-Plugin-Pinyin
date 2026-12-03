@@ -52,4 +52,4 @@ console.log(names);
 
 المكونان مستقلان ويمكن تثبيتهما معا. يوفر هذا المكون الوحدة `pinyin` ويعيد القراءات المرشحة لكل حرف ويدعم تقسيم الكلمات ووضعي الألقاب وأسماء الأماكن, بينما يوفر مكون Pinyin4j الوحدة `pinyin4j` ويعيد سلاسل البينيين ويدعم عدة أنظمة للكتابة بالحروف اللاتينية مثل Wade-Giles.
 
-راجع [وثائق AutoJs6 > بينيين](https://docs.autojs6.com/#/pinyin) لجميع الدوال والخيارات, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) لمعلومات أخرى.
+راجع [وثائق AutoJs6 > بينيين](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin) لجميع الدوال والخيارات, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) لمعلومات أخرى.

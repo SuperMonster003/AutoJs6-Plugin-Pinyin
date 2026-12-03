@@ -52,4 +52,4 @@ AutoJs6 가 사용할 수 있는 Pinyin 플러그인을 찾지 못하면 호출 
 
 두 플러그인은 서로 독립적이며 함께 설치할 수 있습니다. 이 플러그인은 `pinyin` 모듈을 제공하여 글자별 후보 발음을 반환하고 단어 분할, 성씨 모드, 지명 모드를 지원합니다. Pinyin4j 플러그인은 `pinyin4j` 모듈을 제공하여 병음 문자열을 반환하고 웨이드-자일스 등 여러 로마자 표기 체계를 지원합니다.
 
-모든 메서드와 옵션은 [AutoJs6 문서 > 병음](https://docs.autojs6.com/#/pinyin) 을, 기타 정보는 [프로젝트 홈페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) 를 참고하세요.
+모든 메서드와 옵션은 [AutoJs6 문서 > 병음](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin) 을, 기타 정보는 [프로젝트 홈페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin) 를 참고하세요.
